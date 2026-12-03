@@ -15,6 +15,6 @@ les principes sont décrits ici.
 
 
 
-**Cyberstack** — Conseil cyber et développement de systemes d'IA les entreprises. · [cyberstack.fr](https://www.cyberstack.fr)
+**Cyberstack** — Conseil cyber et développement de systemes IA pour entreprise. · [cyberstack.fr](https://www.cyberstack.fr)
 
 ---
