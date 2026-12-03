@@ -11,7 +11,7 @@ les principes sont décrits ici, les implémentations restent confidentielles.
 |---|---|
 | CyberGuard IA | Détecte les incidents Active Directory et alerte automatiquement les équipes cyber |
 | Assistant IA local | Assistant conversationnel avec LLM local, les données ne sortent pas de l'entreprise |
-| *(à compléter par Pete : une ligne par IA)* |
+| *(en cours de construction)* |
 
 ## Contact
 
