@@ -2,8 +2,7 @@
 
 Solutions d'IA locales et souveraines.
 
-Les systèmes ci-dessous sont des réalisations Cyberstack :
-les principes sont décrits ici.
+Les systèmes ci-dessous sont des réalisations proposées par Cyberstack :
 
 ## Systèmes d'IA 
 
