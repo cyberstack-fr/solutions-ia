@@ -10,7 +10,7 @@ Les systèmes ci-dessous sont des réalisations proposées par Cyberstack :
 |---|---|
 | Company chat IA | Assistant conversationnel LLM local, sans lien avec l'extérieur, vos données ne sortent pas. |
 | Audit Botnet | IA (LLM+RAG) locale qui apprend le trafic normal de votre réseau domotique et par écoute passive, détecte les IOT infectés par un botnet. |
-| Audit Injection | IA (LLM+RAG) par token, qui détecte les attaques sur un IOT. A dépoyer entre IOT et SIEM. |
+| Audit Injection | IA (LLM+RAG/token), qui détecte les attaques sur IOT (borne de recharge de véhicules électriques(surcharge, vol d'énergie, fraude de facturation). |
 | CyberGuard DC | IA (LLM+RAG local) qui détecte les incidents sur votre SI et alerte les équipes cyber, fonctionne sans connexion internet. |
 | Profilage 0-Day | IA (ML)locale qui détecte sur vos objets connectés des attaques jamais vues, en apprenant uniquement leur comportement sain. |
 | Computer vision Recon | IA (ML) locale qui reconnait par apprentissage, tri et classifie des images qu'il n'a jamais vues auparavant. |
