@@ -13,7 +13,7 @@ les principes sont décrits ici.
 | AuditPassif IOT | IA locale qui apprend le trafic normal de votre réseau domotique et détecte les équipements infectés par un botnet, en écoute 100 % passive. |
 | CyberGuard DC | IA locale qui détecte les incidents sur votre SI et alerte les équipes cyber, fonctionne sans connexion internet. |
 | CyberDetect | LLM+RAG par token, qui détecte les attaques sur un IOT. A dépoyer entre IOT et SIEM. |
-| ProfilIA Zero-Day | IA locale qui détecte sur vos objets connectés des attaques jamais vues, en apprenant uniquement leur comportement sain. |
+| Profilage 0-Day | IA locale qui détecte sur vos objets connectés des attaques jamais vues, en apprenant uniquement leur comportement sain. |
 | Computer vision ML | IA locale qui reconnait, tri et classifie des images qu'il n'a jamais vues auparavant. |
 | Computer vision ML | IA locale qui calcule l'heure de la prise d'une photgraphie, sans l'avoir vue auparavant. |
 | Recherche d'images ML | IA locale de recherche visuelle géospatiale, identifiant l'image fournie au sein d'une bdd. |
