@@ -11,6 +11,7 @@ les principes sont décrits ici.
 |---|---|
 | CyberGuard IA | Détecte les incidents sur votre SI et alerte les équipes cyber, fonctionne sans connexion internet. |
 | Company IA | Assistant conversationnel LLM local, sans lien avec l'extérieur, vos données ne sortent pas. |
+| Computer vision ML| | IA qui reconnait, tri et classifie des images qu'il n'a jamais vues auparavant, par apprentissage supervisé. |
 | *(en cours de construction)* |
 
 
