@@ -10,7 +10,7 @@ Les systèmes ci-dessous sont des réalisations proposées par Cyberstack :
 |---|---|
 | Assistant IA local | Assistant conversationnel avec IA locale : vos données ne sortent jamais de l'entreprise. |
 | AuditPassif IA | IA locale qui apprend le trafic normal de votre réseau domotique et détecte les objets connectés infectés par un botnet, en écoute 100 % passive. |
-| IA Bornes VE | IA locale qui détecte les attaques sur vos bornes de recharge de véhicules électriques : surcharge, vol d'énergie, fraude de facturation. |
+| IA Bornes VE | IA locale qui détecte les attaques sur bornes de recharge de véhicules électriques : surcharge, vol d'énergie, fraude de facturation. |
 | CyberGuard DC | IA locale qui détecte les incidents sur votre SI et alerte les équipes cyber. Fonctionne sans connexion internet. |
 | ProfilIA Zero-Day | IA locale qui détecte sur vos objets connectés des attaques jamais vues, en apprenant uniquement leur comportement sain. |
 | Vision IA Tri | IA locale qui reconnaît, trie et classifie des images qu'elle n'a jamais vues auparavant. |
