@@ -1,6 +1,6 @@
-# AI Lab — Cyberstack
+# Solutions IA — Cyberstack
 
-Conception de systèmes d'IA locaux et souverains pour les TPE/PME.
+Solutions d'IA locales et souveraines pour les TPE/PME.
 
 Les systèmes ci-dessous sont des réalisations Cyberstack :
 les principes sont décrits ici, les implémentations restent confidentielles.
