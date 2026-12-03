@@ -14,7 +14,7 @@ Les systèmes ci-dessous sont des réalisations proposées par Cyberstack :
 | CyberGuard DC | IA locale qui détecte les incidents sur votre SI et alerte les équipes cyber. Fonctionne sans connexion internet. |
 | ProfilIA Zero-Day | IA locale qui détecte sur vos objets connectés des attaques jamais vues, en apprenant uniquement leur comportement sain. |
 | Vision IA Tri | IA locale qui reconnaît, trie et classifie des images qu'elle n'a jamais vues auparavant. |
-| Vision IA Horodatage | IA locale qui calcule l'heure de la prise d'une photographie sans l'avoir vue auparavant. |
+| Vision IA Horodatage | IA locale qui calcule l'heure de la prise d'une photographie. |
 | Vision IA Recherche | IA locale de recherche visuelle géospatiale, identifiant l'image fournie au sein d'une base de données. |
 | GeoVision IA | IA locale qui détecte, classe et géolocalise les véhicules sur imagerie satellite, avec compte-rendu cartographié. |
 
