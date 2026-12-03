@@ -15,7 +15,7 @@ les principes sont décrits ici, les implémentations restent confidentielles.
 
 ## Contact
 
-**Cyberstack** — conseil cyber et développement de systemes d'IA d'entreprise · [cyberstack.fr](https://www.cyberstack.fr)
+**Cyberstack** — Conseil cyber et développement de systemes d'IA les entreprises. · [cyberstack.fr](https://www.cyberstack.fr)
 
 ---
 Contenu volontairement sanitized : aucune donnée réelle, aucun secret.
