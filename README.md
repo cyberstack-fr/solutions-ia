@@ -10,7 +10,7 @@ les principes sont décrits ici.
 | Système | Ce qu'il fait |
 |---|---|
 | Company chat IA | Assistant conversationnel LLM local, sans lien avec l'extérieur, vos données ne sortent pas. |
-| AuditPassif IOT | IA (LLM+RAG) locale qui apprend le trafic normal de votre réseau domotique et détecte les équipements infectés par un botnet, en écoute 100 % passive. |
+| AuditPassif IOT | IA (LLM+RAG) locale qui apprend le trafic normal de votre réseau domotique et par écoute passive, détecte les IOT infectés par un botnet. |
 | CyberGuard DC | IA (LLM+RAG local) qui détecte les incidents sur votre SI et alerte les équipes cyber, fonctionne sans connexion internet. |
 | CyberDetect | IA (LLM+RAG) par token, qui détecte les attaques sur un IOT. A dépoyer entre IOT et SIEM. |
 | Profilage 0-Day | IA (ML)locale qui détecte sur vos objets connectés des attaques jamais vues, en apprenant uniquement leur comportement sain. |
