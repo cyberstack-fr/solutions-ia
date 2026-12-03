@@ -10,7 +10,7 @@ les principes sont décrits ici, les implémentations restent confidentielles.
 | Système | Ce qu'il fait |
 |---|---|
 | CyberGuard IA | Détecte les incidents sur votre SI et alerte les équipes cyber |
-| Assistant IA local | Assistant conversationnel avec LLM local, les données ne sortent pas de l'entreprise |
+| Assistant IA local | Assistant conversationnel LLM lcoal, les données ne sortent pas de l'entreprise |
 | *(en cours de construction)* |
 
 ## Contact
