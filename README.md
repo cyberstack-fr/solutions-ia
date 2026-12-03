@@ -23,7 +23,7 @@ les principes sont décrits ici.
 
 
 
-| *(en cours de construction)* |
+*(Cette page est en cours de construction)*
 
 
 
