@@ -3,7 +3,7 @@
 Solutions d'IA locales et souveraines pour les TPE/PME.
 
 Les systèmes ci-dessous sont des réalisations Cyberstack :
-les principes sont décrits ici, les implémentations restent confidentielles.
+les principes sont décrits ici.
 
 ## Systèmes d'IA
 
