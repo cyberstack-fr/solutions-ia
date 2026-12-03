@@ -10,7 +10,7 @@ les principes sont décrits ici, les implémentations restent confidentielles.
 | Système | Ce qu'il fait |
 |---|---|
 | CyberGuard IA | Détecte les incidents sur votre SI et alerte les équipes cyber, fonctionne sans connexion internet. |
-| Compagy IA | Assistant conversationnel LLM local, sans lien avec l'extérieur, vos données ne sortent pas. |
+| Company IA | Assistant conversationnel LLM local, sans lien avec l'extérieur, vos données ne sortent pas. |
 | *(en cours de construction)* |
 
 ## Contact
