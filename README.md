@@ -13,7 +13,7 @@ les principes sont décrits ici.
 | Company IA | Assistant conversationnel LLM local, sans lien avec l'extérieur, vos données ne sortent pas. |
 | *(en cours de construction)* |
 
-## Contact
+
 
 **Cyberstack** — Conseil cyber et développement de systemes d'IA les entreprises. · [cyberstack.fr](https://www.cyberstack.fr)
 
